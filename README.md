@@ -1,3 +1,5 @@
+
+
 # dvlt.cu
 
 <p align="center">
@@ -183,7 +185,7 @@ open tools/viewer.html
 chrome tools/viewer.html
 firefox tools/viewer.html
 ```
-then drag `scene.ply` **and** `poses.json` onto the page. Orbit to look around; each frustum is one input view. No install, no node/npm, no server, it's one HTML file and a couple of vendored `.js`, all running locally.
+then drag the output folder (or `scene.ply` **and** `poses.json`) onto the page. Orbit to look around; each frustum is one input view. No install, no node/npm, no server, it's one HTML file and a couple of vendored `.js`, all running locally.
 
 ---
 
